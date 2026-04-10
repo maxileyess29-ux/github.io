@@ -1,0 +1,86 @@
+
+    body {
+        font-family: Arial;
+        background-color: yellow;
+        color: red;
+        text-align: center;
+        margin: 0;
+    }
+
+    /* MENÚ */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: orange;
+        padding: 10px;
+    }
+
+    button {
+        padding: 10px;
+        margin: 5px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+    }
+
+    /* SECCIONES */
+    section {
+        min-height: 120vh;
+        padding-top: 100px;
+    }
+
+    #INICIO { background-color: yellow; }
+    #ACERCA { background-color: #fff3a0; }
+    #AYUDA { background-color: #ffe066; }
+
+    h1 {
+        font-size: 18px;
+        margin-top: 40px;
+        color: lightgreen;
+    }
+
+    h2 {
+        font-size: 12px;
+        color: red;
+        margin-top: 40px;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 12px;
+        color: red;
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.7;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    ul li {
+        font-size: 12px;
+        color: red;
+        margin: 5px 0;
+    }
+
+    img {
+        width: 260px;
+        height: 320px;
+        object-fit: cover;
+        margin: 20px;
+        border-radius: 8px;
+    }
+
+    video {
+        margin-top: 10px;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 20px;
+        font-size: 12px;
+        color: red;
+    }
